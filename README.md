@@ -1,4 +1,4 @@
-## Hi there 👋
+## ABOUT ME
 
 <--
 - 🔭 Hello, I am a college student currently working on my Bachelor's Degree in computer science.
